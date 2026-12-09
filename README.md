@@ -53,7 +53,7 @@ The stability flag records whether every declared setting is eligible and reache
 
 The four-exposure analysis examines five fixed HDL-related targets alongside apolipoprotein B (ApoB), triglycerides and apolipoprotein A-I (ApoA-I). Cohort-specific exposure associations were combined with the prespecified stroke outcome for each pairing. Instrument sets were assembled from the significant union, LD clumped and harmonised before analysis. Three working exposure-error covariance settings were considered for each cohort and target.
 
-The analysis records 30 prespecified cohort–target–covariance slots: 26 were estimated and four were excluded by the prespecified covariance-matrix eligibility checks. All target estimates had 95% jackknife intervals that included an odds ratio of 1. The figure and source table in this repository are derived from the frozen aggregate results. Outcome definitions and exposure–outcome sample overlap should be considered when comparing the two pairings. Source GWAS data are subject to their providers' access and reuse conditions and are not included in this repository.
+The analysis records 30 prespecified cohort–target–covariance slots. All target estimates had 95% jackknife intervals that included an odds ratio of 1. The figure and source table in this repository are derived from the frozen aggregate results. Outcome definitions and exposure–outcome sample overlap should be considered when comparing the two pairings.
 
 The [source table](results/apoa1_four_exposure/four_exposure_30_slots_audit.tsv) includes all 30 slots and their eligibility status. To regenerate the figure, install `numpy`, `pandas` and `matplotlib` and run:
 
