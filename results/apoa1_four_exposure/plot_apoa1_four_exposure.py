@@ -39,12 +39,13 @@ for ax, cohort, title in zip(axs,['EstBB','UKBB'],['EstBB / GIGASTROKE','UKBB / 
     ax.grid(axis='x',color='#e8ebef',lw=.7); ax.set_axisbelow(True)
     ax.set_title(title,fontsize=11,fontweight='bold',loc='left',pad=12)
     ax.set_xlabel('Odds ratio (95% jackknife interval)',fontsize=9)
+    ax.spines['bottom'].set_visible(True); ax.spines['bottom'].set_linewidth(0.8)
     ax.tick_params(axis='both',length=0,pad=6)
     if cohort=='UKBB': ax.text(2.13,4.48,'Not fitted',ha='center',va='bottom',fontsize=7,color='#717984')
 axs[0].set_ylabel('Target metabolite',fontsize=9)
 fig.text(.02,.94,'A',fontsize=15,fontweight='bold')
 handles=[Line2D([0],[0],color=colors[c],marker='o',lw=1.4,markersize=5,label=f'{c:g}') for c in [0.25,.5,1.]]
-handles += [Line2D([0],[0],color='#59616d',marker='D',lw=0,markersize=5,label='Minimum conditional F < 10'),Line2D([0],[0],color='#8c929a',marker='x',lw=0,markersize=5,label='Ineligible matrix')]
+handles += [Line2D([0],[0],color='#59616d',marker='D',lw=0,markersize=5,label='Minimum conditional F < 10'),Line2D([0],[0],color='#8c929a',marker='x',lw=0,markersize=5,label='Not estimated: non-positive-definite covariance')]
 fig.legend(handles=handles,title='Joint small-Z cutoff',loc='lower center',bbox_to_anchor=(.53,.075),ncol=5,frameon=False,fontsize=8,title_fontsize=8,columnspacing=1.4)
 fig.text(.12,.025,'Four-exposure Q-minimisation adjusted for ApoB, triglycerides and ApoA-I; intervals condition on estimated covariance.',fontsize=8,color='#444')
 fig.subplots_adjust(left=.25,right=.97,top=.86,bottom=.25)
