@@ -49,8 +49,27 @@ setting. Use `eligible`, `unmatched`, `capacity_limited` or
 
 The stability flag records whether every declared setting is eligible and reaches the selected H4 threshold. Exit code `0` indicates a completed audit, `1` identifies a manifest mismatch, and `2` identifies an invalid input or I/O error.
 
+## ApoA-I-adjusted analysis
+
+The four-exposure analysis examines five fixed HDL-related targets alongside apolipoprotein B (ApoB), triglycerides and apolipoprotein A-I (ApoA-I). Cohort-specific exposure associations were combined with the prespecified stroke outcome for each pairing. Instrument sets were assembled from the significant union, LD clumped and harmonised before analysis. Three working exposure-error covariance settings were considered for each cohort and target.
+
+The analysis records 30 prespecified cohort–target–covariance slots: 26 were estimated and four were excluded by the prespecified covariance-matrix eligibility checks. All 26 target estimates had 95% jackknife intervals that included an odds ratio of 1. One of the 26 fitted slots had a minimum conditional F statistic below 10. Estimates use Q-minimisation and are conditional on the selected working covariance matrix. The analysis describes sensitivity to model assumptions; it does not by itself establish a causal effect independent of the other exposures or a new multiplicity-controlled finding.
+
+The figure and source table in this repository are derived from the frozen aggregate results. Outcome definitions and exposure–outcome sample overlap should be considered when comparing the two pairings. Source GWAS data are subject to their providers' access and reuse conditions and are not included in this repository.
+
+![Four-exposure covariance sensitivity](results/apoa1_four_exposure/ApoA1_four_exposure_sensitivity.png)
+
+The [source table](results/apoa1_four_exposure/four_exposure_30_slots_audit.tsv) includes all 30 slots and their eligibility status. To regenerate the figure, install `numpy`, `pandas` and `matplotlib` and run:
+
+```sh
+python results/apoa1_four_exposure/plot_apoa1_four_exposure.py
+```
+
+The script writes SVG, PDF and PNG files beside the source table. The SVG retains text elements for editing. A jackknife interval is conditional on its estimated exposure-error covariance; it does not incorporate the uncertainty of estimating that covariance.
+
 ## Data and reuse
 
 [Data and method sources](DATA_SOURCES.md) lists the original studies and data providers. Access and reuse follow the terms of each source.
 
 Copyright Fudan University Xu Lab. Contact: shumaoxu@fudan.edu.cn
+
