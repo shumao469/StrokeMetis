@@ -1,0 +1,30 @@
+{
+  "source_sha256": "dd2885635082587c8fefb74c8075a70045eb2ec3d3e70171fe91da4131ed60b8",
+  "source_doi": "10.1038/s41598-023-40838-7",
+  "estimator": "log then fold-fitted scaling then ridge logistic regression",
+  "tuning": "Stratified four-fold inner CV, negative log loss, no class weighting",
+  "inverse_penalties": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "evaluation": "Stratified five-fold outer CV, primary first seed, four repeat splits for stability",
+  "outer_seeds": [
+    731,
+    1381,
+    2099,
+    2927,
+    3529
+  ],
+  "reference": "Prevalence of the outer training fold. AUROC 0.5 and AP equal to event rate for an uninformative constant ranking. Fold probabilities are used for reference Brier.",
+  "uncertainty": "Percentile participant bootstrap of fixed primary OOF predictions. Does not refit models or account for CV training dependence.",
+  "bootstrap_repeats": 2000,
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "1.26.4",
+    "scipy": "1.16.3",
+    "sklearn": "1.7.2"
+  }
+}

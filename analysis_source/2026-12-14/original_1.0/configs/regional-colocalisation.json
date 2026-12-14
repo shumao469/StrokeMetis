@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-10-16T10:52:21.925125+08:00",
+  "posthoc_exploratory": true,
+  "traits": [
+    "X",
+    "ApoB",
+    "TG",
+    "Y"
+  ],
+  "windows_bp": [
+    250000,
+    500000,
+    1000000
+  ],
+  "p12": [
+    1e-06,
+    1e-05,
+    0.0001
+  ],
+  "L": [
+    10,
+    20
+  ],
+  "ridge": [
+    0.02,
+    0.1
+  ],
+  "source_variant_selection": "all variants in maximal region; source EOF verified; no exposure or outcome significance filter",
+  "analysis_variants": "autosomal nonpalindromic biallelic SNVs; INFO>=.8 and MAF>=.01 for exposures; valid finite statistics; exact reciprocal coordinate and allele agreement; ambiguous duplicates excluded",
+  "reference": "1000G EUR503; mean-imputed dosage; MAF>.01; missing<=.05; aligned EAF discrepancy<=.15 for all four traits",
+  "diagnostic_gate": "heuristic: >=200 SNPs, <10000 matrix limit, all qualified leads and original anchor retained; RSS_s<=.2, <=1% logLR>2/absZ>2 flags and no flagged absZ>6",
+  "computational_limit": ">=10000 final common reference variants is resource-unresolved; never thin SNPs or lower diagnostic thresholds to pass",
+  "signal_matching": "all primary500kb/L10/ridge.02/p12=1e-5 pairs; unique mutual CS Jaccard>=.5 matching over36 window/L/ridge/prior settings; no maxH4 selection",
+  "no_CS": "uninformative, not negative",
+  "at_capacity": "sensitivity only",
+  "failed_gate": "retain diagnostics; no inference-eligible fit",
+  "covariance_and_independence": "regional sharing does not establish lipid-independent action, no covariance or source-independence certification",
+  "method_sources": [
+    "https://chr1swallace.github.io/coloc/articles/a06_SuSiE.html",
+    "https://stephenslab.github.io/susieR/reference/estimate_s_rss.html",
+    "https://stephenslab.github.io/susieR/reference/kriging_rss.html"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "at": "2026-11-05T09:34:26.718595+08:00",
+  "label": "authorized_exact_same_coordinate_key_order_recovery_once",
+  "legacy_protocol_sha256": "50f9a55dc79997e002d23769f3d05b73b1fd53d0b34bb1b0edc611d6d325ca76",
+  "QC": {
+    "legacy_stage5_identical": true,
+    "autosomes": [
+      1,
+      22
+    ],
+    "exclude_GRCh38_MHC_chr6_bp_inclusive": [
+      25000000,
+      35000000
+    ],
+    "biallelic_ACGT_SNV": true,
+    "palindromic_SNV_excluded": false,
+    "finite_Z_and_positive_SE": true,
+    "each_exposure_MAF_min_inclusive": 0.01,
+    "each_exposure_INFO_min_inclusive": 0.8,
+    "F_filter": false,
+    "GWAS_P_filter": false,
+    "pairwise_null_selection": "both abs(Z)<fixed cut; same exact effect/other allele row required"
+  },
+  "fitting": {
+    "same_official_truncated_BVN_objective": true,
+    "mean": [
+      0,
+      0
+    ],
+    "untruncated_marginal_variances": [
+      1,
+      1
+    ],
+    "lambda_bounds": [
+      -0.995,
+      0.995
+    ],
+    "primary_quadrature_order": 80,
+    "check_order": 120,
+    "quadrature_abs_tolerance": 1e-05,
+    "optimizer_xatol": 1e-10,
+    "leave_one_chromosome_out": "range sensitivity only; NOT confidence interval",
+    "boundary_abs_lambda": 0.99,
+    "PSD_projection": false,
+    "minimum_eigenvalue_for_followon": 1e-10,
+    "model_covariance": "pcor=estimated lambda, not measured covariance; true_covariance_known=false"
+  },
+  "fixed_candidates": [
+    "ApoB_by_ApoA1",
+    "HDL_C",
+    "L_VLDL_FC_pct",
+    "M_HDL_C",
+    "M_HDL_CE",
+    "M_HDL_L",
+    "S_HDL_PL_pct",
+    "S_VLDL_CE_pct",
+    "XS_VLDL_FC_pct"
+  ],
+  "traits": [
+    "ApoB",
+    "ApoB_by_ApoA1",
+    "HDL_C",
+    "L_VLDL_FC_pct",
+    "M_HDL_C",
+    "M_HDL_CE",
+    "M_HDL_L",
+    "S_HDL_PL_pct",
+    "S_VLDL_CE_pct",
+    "Total_TG",
+    "XS_VLDL_FC_pct"
+  ],
+  "pairs": [
+    [
+      "ApoB",
+      "ApoB_by_ApoA1"
+    ],
+    [
+      "ApoB",
+      "HDL_C"
+    ],
+    [
+      "ApoB",
+      "L_VLDL_FC_pct"
+    ],
+    [
+      "ApoB",
+      "M_HDL_C"
+    ],
+    [
+      "ApoB",
+      "M_HDL_CE"
+    ],
+    [
+      "ApoB",
+      "M_HDL_L"
+    ],
+    [
+      "ApoB",
+      "S_HDL_PL_pct"
+    ],
+    [
+      "ApoB",
+      "S_VLDL_CE_pct"
+    ],
+    [
+      "ApoB",
+      "Total_TG"
+    ],
+    [
+      "ApoB",
+      "XS_VLDL_FC_pct"
+    ],
+    [
+      "ApoB_by_ApoA1",
+      "Total_TG"
+    ],
+    [
+      "HDL_C",
+      "Total_TG"
+    ],
+    [
+      "L_VLDL_FC_pct",
+      "Total_TG"
+    ],
+    [
+      "M_HDL_C",
+      "Total_TG"
+    ],
+    [
+      "M_HDL_CE",
+      "Total_TG"
+    ],
+    [
+      "M_HDL_L",
+      "Total_TG"
+    ],
+    [
+      "S_HDL_PL_pct",
+      "Total_TG"
+    ],
+    [
+      "S_VLDL_CE_pct",
+      "Total_TG"
+    ],
+    [
+      "Total_TG",
+      "XS_VLDL_FC_pct"
+    ]
+  ],
+  "primary_z_threshold": 0.5,
+  "sensitivity_z_thresholds": [
+    0.25,
+    1.0
+  ],
+  "patch_scope": {
+    "only_same_coordinate_full_key_order": true,
+    "key": [
+      "chromosome",
+      "base_pair_location",
+      "effect_allele",
+      "other_allele"
+    ],
+    "carry_final_coordinate_until_complete": true,
+    "duplicate_or_different_key_sets": "fatal, no dropping",
+    "coordinate_sequence_or_EOF_disagreement": "fatal, no fallback",
+    "missing_key_alleles": "fatal, no imputation",
+    "swap_or_complement_or_beta_flip": false,
+    "position_proxy_or_row_number_join": false,
+    "original_QC_function_called_unchanged": true,
+    "beta_SE_EAF_INFO_permuted_together": true,
+    "max_coordinate_block_rows": 100000
+  },
+  "scan": {
+    "chunk_rows": 25000,
+    "expected_UKBB_rows": 95729866,
+    "sources": 11,
+    "max_worker_starts": 1,
+    "automatic_retries": 0,
+    "CPU_affinity_cores": 1,
+    "BLAS_threads": 1,
+    "windows_priority": "BelowNormal",
+    "no_OS_restart": true,
+    "original_AD_and_E_read_only": true
+  },
+  "expected_lambda_cells": 114,
+  "expected_pcor_matrices": 54,
+  "claim_boundary": [
+    "post-results exploratory sensitivity; candidate selection not independent",
+    "true covariance, overlap, endpoint equivalence and mechanistic/causal independence not certified",
+    "LD and approximate null assumptions retained; no leave-chromosome confidence claim",
+    "no choosing favorable threshold or matrix; original AD multiplicity unchanged"
+  ],
+  "eta": {
+    "UKBB_scan_hours": [
+      1,
+      3
+    ],
+    "lambda_and_merge_hours": [
+      0.1,
+      0.5
+    ],
+    "basis": "Observed EstBB11source scan ~700s for26.17m rows each; UKBB95.73m3.66x plus exact-key normalization overhead; no full rerun benchmark",
+    "excludes": "54official jackknife followon or downstream scientific validation"
+  }
+}
