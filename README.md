@@ -7,7 +7,7 @@ StrokeMetis provides documentation, worked examples and command-line utilities f
 
 ## Scientific analysis source
 
-The [archived analysis source](analysis_source/2026-12-14/README.md) contains the MR, covariance, colocalisation, ApoA-I, CKB, BBJ and TIA analysis scripts, together with provenance checks and instructions for obtaining authorised inputs. The archive README describes the dependencies and conditions for reuse.
+The [scientific analysis source](analysis_source/README.md) contains the MR, covariance, colocalisation, ApoA-I, CKB, BBJ, particle and TIA scripts. The source guide describes dependencies and input requirements.
 
 ## Quickstart
 

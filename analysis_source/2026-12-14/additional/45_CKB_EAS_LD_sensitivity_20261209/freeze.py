@@ -1,4 +1,0 @@
-import json,hashlib,pathlib,datetime
-p=pathlib.Path(r'H:\卒中血液代谢\StrokeMetis_Contrast_20261202\45_CKB_EAS_LD_sensitivity_20261209'); a=json.loads((p/'aggregation_pending_audit.json').read_text(encoding='utf8')); txt=(p/'independent_R_verification.txt').read_text(encoding='utf8'); assert txt.startswith('PASS independent R'); sha=lambda q:hashlib.sha256(q.read_bytes()).hexdigest()
-a.update(status='frozen_independent_R_audit_passed',frozen_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),independent_R_report_sha256=sha(p/'independent_R_verification.txt'),input_preflight_sha256=sha(p/'input_preflight.json'),admission_F_sha256=sha(p/'admission_F.json'),jobs_sha256=sha(p/'jobs_all.json'),script_sha256={f:sha(p/f) for f in ['prepare_sensitivity.py','preflight_F.R','aggregate.py','verify_independent_R.R']})
-(p/'sensitivity_freeze_audit.json').write_text(json.dumps(a,indent=2,ensure_ascii=False),encoding='utf8');print(a['status'])

@@ -1,0 +1,254 @@
+{
+  "files": [
+    {
+      "path": "apoa1/covariance_uncertainty/audit_covariance.py",
+      "bytes": 3574,
+      "sha256": "1577b7d1a91d306190e36c20cae84b6cbb8b9111851ec6414ac77b204ac4547b"
+    },
+    {
+      "path": "apoa1/estimate_apoa1_covariance.py",
+      "bytes": 7924,
+      "sha256": "9aa123cd94f3511e02bee8b66a18d013a239a005634e66d8f572dfd8f597e484"
+    },
+    {
+      "path": "apoa1/four_exposure/prepare_four_exposure.py",
+      "bytes": 5318,
+      "sha256": "3a6935f1aec7d860a3b9fdfe5b438a04c82c97f5e31733aaf7e21f78853c91a8"
+    },
+    {
+      "path": "apoa1/four_exposure_full_union/four_exposure_union.py",
+      "bytes": 10164,
+      "sha256": "43bc06278db4e30f8cd964b99ebe6cc1668c32fb19fb9b05d1ebd6f0417eec8a"
+    },
+    {
+      "path": "apoa1/input_admission_audit.py",
+      "bytes": 3219,
+      "sha256": "9eb928b7dfb72fc083687d0e60d597cb7ba318a0c8262413697d4b0b9df8dac8"
+    },
+    {
+      "path": "bbj/ckb/bbj_eas_independent_ckb_replication.py",
+      "bytes": 17251,
+      "sha256": "730719f62c5b2b1dd200f7e79d81c4976c5deea7438f8ecdf50d1644466d1ed0"
+    },
+    {
+      "path": "bbj/ckb/independent_bbj_audit.py",
+      "bytes": 4763,
+      "sha256": "781ddbb584267abf7986a4e332f110a7240095b1e915b86c95ce809764402423"
+    },
+    {
+      "path": "ckb/apoa1/four_admission.R",
+      "bytes": 2249,
+      "sha256": "35091c48157b26a377bce80963ef45a61f244c475d2f7ef2522f68eeb24ced73"
+    },
+    {
+      "path": "ckb/apoa1/prepare_four_match.py",
+      "bytes": 3978,
+      "sha256": "029e06c83a1de29b0208faecc55d6d5eed375d6ed02dbf8b18547856c6339775"
+    },
+    {
+      "path": "ckb/candidate_mr/audit_ckb_mvmr_inputs.py",
+      "bytes": 1968,
+      "sha256": "a34b19e4feccf7be06694c760c3df74fa8180dccf5334ff6e109f396ebe2f95b"
+    },
+    {
+      "path": "ckb/candidate_mr/prepare_ckb_i63_mvmr.py",
+      "bytes": 9301,
+      "sha256": "d920ce6cba1260452ce2f8fe68a95afbadac01d7c8952d4aae20ae27d21f5aae"
+    },
+    {
+      "path": "ckb/east_asian_ld/audit_tool_missingness.py",
+      "bytes": 3949,
+      "sha256": "9648e1ecb0c1bc4563ec36e18bf07788ca41d6ea1ef303ffafcb08cecfabc0f9"
+    },
+    {
+      "path": "ckb/ld_sensitivity/aggregate.py",
+      "bytes": 4195,
+      "sha256": "83a73fb6812bdc6da8c2167d62d8730f451c7db21e3d3ea6d69f51d886d79b03"
+    },
+    {
+      "path": "ckb/ld_sensitivity/prepare_sensitivity.py",
+      "bytes": 3562,
+      "sha256": "d119d0093a9b82d9652c3ab2aea486bb168fff0b837b5e9670ad19883631d968"
+    },
+    {
+      "path": "ckb/ld_sensitivity/verify_independent_R.R",
+      "bytes": 1104,
+      "sha256": "62c544465f939cad6e5c0eca326bedd6843c1ec3f4a0f140b44aeae7699c6afe"
+    },
+    {
+      "path": "ckb/matched_models/matched_comparison.py",
+      "bytes": 5367,
+      "sha256": "09e69846584fa59a39bb0c7a7b9658f922fc83baa09b7b6de0c4dfefb5107e39"
+    },
+    {
+      "path": "ckb/matched_models/verify_independent_R.R",
+      "bytes": 1267,
+      "sha256": "d7d511dc3d1612ab54a1775d0b8f80e600270168939e070a8c7fe21a5bb3b243"
+    },
+    {
+      "path": "ckb/optimizer/audit_jackknife.R",
+      "bytes": 3241,
+      "sha256": "eedc9cd3008e6815197344de2c52a568ec79e415547696932f14ae747a7b912d"
+    },
+    {
+      "path": "ckb/optimizer/audit_optimizer.R",
+      "bytes": 3801,
+      "sha256": "de78ce83e5780ed2c4f5432dd69774b955b95f70f93d8592655084dfe50969c3"
+    },
+    {
+      "path": "coloc/multisignal_regions.py",
+      "bytes": 20650,
+      "sha256": "183c9bcee414864572d33e9e7adbf69e776676d3f89c2718d4135e1790070de8"
+    },
+    {
+      "path": "coloc/multisignal_regions.R",
+      "bytes": 7207,
+      "sha256": "a96050684b0d66dd735166300552e25e998b5e6255bb693d123b171b3c60a45b"
+    },
+    {
+      "path": "coloc/test_multisignal_regions.py",
+      "bytes": 2788,
+      "sha256": "898397e1db982ff837fa949bca9eb0ca451f89cc85bcf40ef96eafb3381f6600"
+    },
+    {
+      "path": "configs/covariance-final.json",
+      "bytes": 4786,
+      "sha256": "b6a2ce4ba95be4140fbb365d857bd567a41695619df3f00d0c669f4b62e86e22"
+    },
+    {
+      "path": "configs/covariance-source.json",
+      "bytes": 4706,
+      "sha256": "36d6ae5b1b247c6db992bb451b79b78a9e562ebdec33ddb9180e28240701342d"
+    },
+    {
+      "path": "configs/mr-screen.json",
+      "bytes": 1455,
+      "sha256": "efbdc5be4c9310b1e03a8beba6c36c3f826e2fc42725af75c518fff96d6e1b37"
+    },
+    {
+      "path": "configs/regional-colocalisation.json",
+      "bytes": 1845,
+      "sha256": "b36670cf7a941b83e2a989cb08a7c3eb03762413fede288756b448c0631e7400"
+    },
+    {
+      "path": "configs/tia-primary.json",
+      "bytes": 1056,
+      "sha256": "c94e786957cac0754f21acb5e4c1d9a148fca8a6764d9e11131f69ceefea720a"
+    },
+    {
+      "path": "configs/tia-sensitivity.json",
+      "bytes": 623,
+      "sha256": "9fe18fb3d68c711ff97bb4002debad833fbdb69e67e612087bd0e0d5dfde0f5a"
+    },
+    {
+      "path": "covariance/align_covariance_variants.py",
+      "bytes": 20240,
+      "sha256": "ea66cf6f5f607131b6370843f1410b15abe15f5e0455d498e42e19cf850a035a"
+    },
+    {
+      "path": "covariance/covariance_models.py",
+      "bytes": 5325,
+      "sha256": "f019bfa34235384e685f762aafade99119867aaef024d9d7a09881d2ce623671"
+    },
+    {
+      "path": "covariance/estimate_pairwise_covariance.py",
+      "bytes": 23069,
+      "sha256": "422668c9226aaa73907758f4ffd5533e1b4d8ecaf2984cd760b8602cb9004d03"
+    },
+    {
+      "path": "covariance/qhet_batch.R",
+      "bytes": 5559,
+      "sha256": "6d5b5235969d57102b232a98f8b503fedfe60aaef872e735f030de07ccebf5da"
+    },
+    {
+      "path": "mr/analysis_utilities.py",
+      "bytes": 10714,
+      "sha256": "5a196047a980b91d3fc2dfbd0204c8b86b648499297f3679fbb0a3f62e3fa1ef"
+    },
+    {
+      "path": "mr/cd_evidence.py",
+      "bytes": 16622,
+      "sha256": "296b1c0fded0af56fa577a8f849a80f1b05241d4c40c2728d70a1d9059fb5c94"
+    },
+    {
+      "path": "mr/core.py",
+      "bytes": 2197,
+      "sha256": "2cee11bf74c827007571df46fe3f2112207d12daeb43e6e4a733fd96adc4fa12"
+    },
+    {
+      "path": "mr/full_gwas_mr.py",
+      "bytes": 23320,
+      "sha256": "fcff97ebca01c4b64fc888c2a0992ab3ceed236e3bb9e28876470b190a69bb76"
+    },
+    {
+      "path": "mr/ivw_check.R",
+      "bytes": 649,
+      "sha256": "88f2c952ae6253158ebd69b14902e47a36b5f999ad4c4d5923d3a6a9d86f2676"
+    },
+    {
+      "path": "mr/mvmr_check.R",
+      "bytes": 1164,
+      "sha256": "ab8277e6b2ae7d09106002b7b3a36bd983789a68213f8e9f378e4ac70e9cb918"
+    },
+    {
+      "path": "mr/pipeline.py",
+      "bytes": 12099,
+      "sha256": "bd2e7cd4225501c0063c186eaf7b7a6613e0f00e3918675789e7182b2294a376"
+    },
+    {
+      "path": "mr/stroke_mr_core.py",
+      "bytes": 3646,
+      "sha256": "55bfb82f76a2e886a906eca9705ca1d7543ed383095da7216c2f31c23ec9a14a"
+    },
+    {
+      "path": "particle/covariance_bounds.py",
+      "bytes": 5700,
+      "sha256": "eb6edc72f0ac27232496a9ce03756002a40df5d6903040a16e090855502d64aa"
+    },
+    {
+      "path": "particle/covariance_omission.py",
+      "bytes": 5374,
+      "sha256": "c16a791bd7aaa09330987d63cf6dd6c2d3dd0b9970eaf440214f67eb0e9cc9cf"
+    },
+    {
+      "path": "particle/load/particle_load_attribution.py",
+      "bytes": 29846,
+      "sha256": "6e8510dfcda00966aaf14fa265cb77d758ffd86243b011b0c0935d56c8484a78"
+    },
+    {
+      "path": "particle/particle_geometry.py",
+      "bytes": 14355,
+      "sha256": "2b17c7b5c90b79b53bab39a1d6436ad6c912fbed7937d0dd1aba0ae71149dee0"
+    },
+    {
+      "path": "particle/README.md",
+      "bytes": 956,
+      "sha256": "ab5ec11a2bd144f2a5717cd7a55ee709ef298d74587a6e437cb8c0109ed891b3"
+    },
+    {
+      "path": "particle/regional_profile.py",
+      "bytes": 12883,
+      "sha256": "43cd5df9c652646dda526bcd4f444c9c5f88316fbe8886accd8605101cbb33ab"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1475,
+      "sha256": "34a1272c8f7d48c6b20e31a00e0572fa83206ce0ecf7bd65f1f5ef3e910c1485"
+    },
+    {
+      "path": "tia/run_tia_benchmark.py",
+      "bytes": 11655,
+      "sha256": "9a639b672305b835fd743b94bf4c3da9d07b07ea48c160e2bae2f64947ba351e"
+    },
+    {
+      "path": "tia/tia_preprocessing_sensitivity.py",
+      "bytes": 12461,
+      "sha256": "d591e0011d15af9973488a3a44add07473f3545b4dae5d8558e31c50f0cc707f"
+    },
+    {
+      "path": "verify_source.py",
+      "bytes": 670,
+      "sha256": "82c95555dcabbd4ecbb6a8bd0a5f2a2cf3f1a504d29353f907228ced96f66462"
+    }
+  ]
+}
